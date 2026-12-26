@@ -21,10 +21,23 @@ HTTPS rules, allows HTTP, and allows SSH from one IP.
     bash harden-nsg.sh <your-public-ip>
 
 ## Screenshots
+### 1. nginx running
 ![nginx](screenshots/nginx.png)
+
+### 2. NSG before: SSH open to any source
 ![NSG before](screenshots/nsg-before.png)
+
+### 3. NSG after: SSH rule removed
 ![SSH removed](screenshots/nsg-ssh-removed.png)
+
+### 4. Nmap before and after removal
 ![Scans before and after](screenshots/scan-before-after.png)
+
+### 5. Script limits SSH to my IP
 ![Script output](screenshots/script-output.png)
+
+### 6. Scan from my IP: SSH open
 ![Scan from my IP](screenshots/scan-my-ip.png)
+
+### 7. Scan from a hotspot: SSH filtered
 ![Scan from hotspot](screenshots/scan-hotspot.png)
